@@ -1,0 +1,49 @@
+{
+  "name": "modelcontextprotocol-servers",
+  "version": "1.0.0",
+  "description": "A collection of Model Context Protocol (MCP) server implementations",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start:filesystem": "node servers/filesystem/index.js",
+    "start:memory": "node servers/memory/index.js",
+    "start:database": "node servers/database/index.js",
+    "start:api": "node servers/api/index.js",
+    "dev": "nodemon --watch servers --ext js,json servers",
+    "test": "jest",
+    "lint": "eslint servers/",
+    "build": "echo 'No build step required for Node.js servers'",
+    "clean": "rm -rf node_modules package-lock.json"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "servers",
+    "tools"
+  ],
+  "author": "panchovial-max",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "zod": "^3.22.4",
+    "dotenv": "^16.3.1",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0",
+    "eslint": "^8.55.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/panchovial-max/modelcontextprotocol-servers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/panchovial-max/modelcontextprotocol-servers/issues"
+  },
+  "homepage": "https://github.com/panchovial-max/modelcontextprotocol-servers#readme"
+}

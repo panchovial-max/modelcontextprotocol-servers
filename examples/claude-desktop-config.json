@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "node",
+      "args": ["/Users/franciscovialbrown/Documents/GitHub/modelcontextprotocol-servers/servers/filesystem/index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    },
+    "memory": {
+      "command": "node",
+      "args": ["/Users/franciscovialbrown/Documents/GitHub/modelcontextprotocol-servers/servers/memory/index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    },
+    "database": {
+      "command": "node",
+      "args": ["/Users/franciscovialbrown/Documents/GitHub/modelcontextprotocol-servers/servers/database/index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    },
+    "api": {
+      "command": "node",
+      "args": ["/Users/franciscovialbrown/Documents/GitHub/modelcontextprotocol-servers/servers/api/index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
